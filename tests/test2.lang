@@ -1,0 +1,53 @@
+## Test 2: Complex Expressions
+## Tests keywords and identifiers in complex combinations
+
+start
+
+## All keywords tested
+condition
+loop
+declare
+output
+input
+function
+return
+break
+continue
+else
+
+## Multiple identifiers
+X
+Y
+Result
+Counter
+Total_sum
+My_var2
+
+## Integer combinations
+10
+20
+100
+0
+9999
+
+## Float combinations
+3.5e2
+1.5E10
+2.0E-3
+0.123456
+
+## Boolean combinations
+true
+false
+
+## String combinations
+"complex expression test"
+"another string"
+
+## Nested keyword usage
+start
+condition
+loop
+finish
+
+finish

@@ -1,0 +1,37 @@
+## Test 3: String Literals with Escape Sequences
+## Tests all valid escape sequences in strings
+
+start
+
+## Newline escape
+"Hello\nWorld"
+
+## Tab escape
+"Column1\tColumn2"
+
+## Quote escape
+"He said \"hello\""
+
+## Backslash escape
+"C:\\Users\\file"
+
+## Return escape
+"line\r"
+
+## Multiple escapes in one string
+"tab\there\nnewline\"quote"
+
+## Empty string
+""
+
+## Strings with identifiers
+Newline_str
+Tab_str
+Quote_str
+Backslash_str
+Mixed_str
+
+## Long string
+"This is a longer string with many words in it"
+
+finish

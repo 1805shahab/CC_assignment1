@@ -1,0 +1,53 @@
+## Test 1: All Valid Tokens
+## Tests all 7 token types without operators
+
+start
+
+## Integer identifiers
+Count
+Zero
+Large
+
+## Float identifiers
+Pi
+Small
+
+## String identifiers
+Greeting
+Message
+
+## Boolean identifiers
+Is_valid
+Is_done
+
+## Integer values
+42
+0
+9999
+
+## Float values
+3.14
+0.000001
+1.5e10
+2.0E-3
+
+## String values
+"Hello World"
+"line1\nline2"
+"col1\tcol2"
+"He said \"hi\""
+"path\\file"
+
+## Boolean values
+true
+false
+
+## Single line comment - ignored
+## Another comment here
+
+#*
+   Multi-line comment
+   spanning multiple lines
+*#
+
+finish

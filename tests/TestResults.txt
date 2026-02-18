@@ -1,0 +1,934 @@
+
+==========================================
+Scanning: tests/test1.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 1: All Valid Tokens", Line: 1, Col: 1>
+<COMMENT, "## Tests all 7 token types without operators", Line: 2, Col: 1>
+<KEYWORD, "start", Line: 4, Col: 1>
+<COMMENT, "## Integer identifiers", Line: 6, Col: 1>
+<IDENTIFIER, "Count", Line: 7, Col: 1>
+<IDENTIFIER, "Zero", Line: 8, Col: 1>
+<IDENTIFIER, "Large", Line: 9, Col: 1>
+<COMMENT, "## Float identifiers", Line: 11, Col: 1>
+<IDENTIFIER, "Pi", Line: 12, Col: 1>
+<IDENTIFIER, "Small", Line: 13, Col: 1>
+<COMMENT, "## String identifiers", Line: 15, Col: 1>
+<IDENTIFIER, "Greeting", Line: 16, Col: 1>
+<IDENTIFIER, "Message", Line: 17, Col: 1>
+<COMMENT, "## Boolean identifiers", Line: 19, Col: 1>
+<IDENTIFIER, "Is_valid", Line: 20, Col: 1>
+<IDENTIFIER, "Is_done", Line: 21, Col: 1>
+<COMMENT, "## Integer values", Line: 23, Col: 1>
+<INTEGER, "42", Line: 24, Col: 1>
+<INTEGER, "0", Line: 25, Col: 1>
+<INTEGER, "9999", Line: 26, Col: 1>
+<COMMENT, "## Float values", Line: 28, Col: 1>
+<FLOAT, "3.14", Line: 29, Col: 1>
+<FLOAT, "0.000001", Line: 30, Col: 1>
+<FLOAT, "1.5e10", Line: 31, Col: 1>
+<FLOAT, "2.0E-3", Line: 32, Col: 1>
+<COMMENT, "## String values", Line: 34, Col: 1>
+<STRING, ""Hello World"", Line: 35, Col: 1>
+<STRING, ""line1\nline2"", Line: 36, Col: 1>
+<STRING, ""col1\tcol2"", Line: 37, Col: 1>
+<STRING, ""He said \"hi\""", Line: 38, Col: 1>
+<STRING, ""path\\file"", Line: 39, Col: 1>
+<COMMENT, "## Boolean values", Line: 41, Col: 1>
+<BOOLEAN, "true", Line: 42, Col: 1>
+<BOOLEAN, "false", Line: 43, Col: 1>
+<COMMENT, "## Single line comment - ignored", Line: 45, Col: 1>
+<COMMENT, "## Another comment here", Line: 46, Col: 1>
+<COMMENT, "*#", Line: 51, Col: 1>
+<KEYWORD, "finish", Line: 53, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 25
+Lines processed                : 53
+Comments removed               : 13
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 9
+  INTEGER      : 3
+  FLOAT        : 4
+  STRING       : 5
+  BOOLEAN      : 2
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Count                          | unknown    | Line: 7    Col: 1    | Freq: 1
+  Zero                           | unknown    | Line: 8    Col: 1    | Freq: 1
+  Large                          | unknown    | Line: 9    Col: 1    | Freq: 1
+  Pi                             | unknown    | Line: 12   Col: 1    | Freq: 1
+  Small                          | unknown    | Line: 13   Col: 1    | Freq: 1
+  Greeting                       | unknown    | Line: 16   Col: 1    | Freq: 1
+  Message                        | unknown    | Line: 17   Col: 1    | Freq: 1
+  Is_valid                       | unknown    | Line: 20   Col: 1    | Freq: 1
+  Is_done                        | unknown    | Line: 21   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test2.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 2: Complex Expressions", Line: 1, Col: 1>
+<COMMENT, "## Tests keywords and identifiers in complex combinations", Line: 2, Col: 1>
+<KEYWORD, "start", Line: 4, Col: 1>
+<COMMENT, "## All keywords tested", Line: 6, Col: 1>
+<KEYWORD, "condition", Line: 7, Col: 1>
+<KEYWORD, "loop", Line: 8, Col: 1>
+<KEYWORD, "declare", Line: 9, Col: 1>
+<KEYWORD, "output", Line: 10, Col: 1>
+<KEYWORD, "input", Line: 11, Col: 1>
+<KEYWORD, "function", Line: 12, Col: 1>
+<KEYWORD, "return", Line: 13, Col: 1>
+<KEYWORD, "break", Line: 14, Col: 1>
+<KEYWORD, "continue", Line: 15, Col: 1>
+<KEYWORD, "else", Line: 16, Col: 1>
+<COMMENT, "## Multiple identifiers", Line: 18, Col: 1>
+<IDENTIFIER, "X", Line: 19, Col: 1>
+<IDENTIFIER, "Y", Line: 20, Col: 1>
+<IDENTIFIER, "Result", Line: 21, Col: 1>
+<IDENTIFIER, "Counter", Line: 22, Col: 1>
+<IDENTIFIER, "Total_sum", Line: 23, Col: 1>
+<IDENTIFIER, "My_var2", Line: 24, Col: 1>
+<COMMENT, "## Integer combinations", Line: 26, Col: 1>
+<INTEGER, "10", Line: 27, Col: 1>
+<INTEGER, "20", Line: 28, Col: 1>
+<INTEGER, "100", Line: 29, Col: 1>
+<INTEGER, "0", Line: 30, Col: 1>
+<INTEGER, "9999", Line: 31, Col: 1>
+<COMMENT, "## Float combinations", Line: 33, Col: 1>
+<FLOAT, "3.5e2", Line: 34, Col: 1>
+<FLOAT, "1.5E10", Line: 35, Col: 1>
+<FLOAT, "2.0E-3", Line: 36, Col: 1>
+<FLOAT, "0.123456", Line: 37, Col: 1>
+<COMMENT, "## Boolean combinations", Line: 39, Col: 1>
+<BOOLEAN, "true", Line: 40, Col: 1>
+<BOOLEAN, "false", Line: 41, Col: 1>
+<COMMENT, "## String combinations", Line: 43, Col: 1>
+<STRING, ""complex expression test"", Line: 44, Col: 1>
+<STRING, ""another string"", Line: 45, Col: 1>
+<COMMENT, "## Nested keyword usage", Line: 47, Col: 1>
+<KEYWORD, "start", Line: 48, Col: 1>
+<KEYWORD, "condition", Line: 49, Col: 1>
+<KEYWORD, "loop", Line: 50, Col: 1>
+<KEYWORD, "finish", Line: 51, Col: 1>
+<KEYWORD, "finish", Line: 53, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 35
+Lines processed                : 54
+Comments removed               : 9
+
+Token counts by type:
+  KEYWORD      : 16
+  IDENTIFIER   : 6
+  INTEGER      : 5
+  FLOAT        : 4
+  STRING       : 2
+  BOOLEAN      : 2
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  X                              | unknown    | Line: 19   Col: 1    | Freq: 1
+  Y                              | unknown    | Line: 20   Col: 1    | Freq: 1
+  Result                         | unknown    | Line: 21   Col: 1    | Freq: 1
+  Counter                        | unknown    | Line: 22   Col: 1    | Freq: 1
+  Total_sum                      | unknown    | Line: 23   Col: 1    | Freq: 1
+  My_var2                        | unknown    | Line: 24   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test3.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 3: String Literals with Escape Sequences", Line: 1, Col: 1>
+<COMMENT, "## Tests all valid escape sequences in strings", Line: 2, Col: 1>
+<KEYWORD, "start", Line: 4, Col: 1>
+<COMMENT, "## Newline escape", Line: 6, Col: 1>
+<STRING, ""Hello\nWorld"", Line: 7, Col: 1>
+<COMMENT, "## Tab escape", Line: 9, Col: 1>
+<STRING, ""Column1\tColumn2"", Line: 10, Col: 1>
+<COMMENT, "## Quote escape", Line: 12, Col: 1>
+<STRING, ""He said \"hello\""", Line: 13, Col: 1>
+<COMMENT, "## Backslash escape", Line: 15, Col: 1>
+<STRING, ""C:\\Users\\file"", Line: 16, Col: 1>
+<COMMENT, "## Return escape", Line: 18, Col: 1>
+<STRING, ""line\r"", Line: 19, Col: 1>
+<COMMENT, "## Multiple escapes in one string", Line: 21, Col: 1>
+<STRING, ""tab\there\nnewline\"quote"", Line: 22, Col: 1>
+<COMMENT, "## Empty string", Line: 24, Col: 1>
+<STRING, """", Line: 25, Col: 1>
+<COMMENT, "## Strings with identifiers", Line: 27, Col: 1>
+<IDENTIFIER, "Newline_str", Line: 28, Col: 1>
+<IDENTIFIER, "Tab_str", Line: 29, Col: 1>
+<IDENTIFIER, "Quote_str", Line: 30, Col: 1>
+<IDENTIFIER, "Backslash_str", Line: 31, Col: 1>
+<IDENTIFIER, "Mixed_str", Line: 32, Col: 1>
+<COMMENT, "## Long string", Line: 34, Col: 1>
+<STRING, ""This is a longer string with many words in it"", Line: 35, Col: 1>
+<KEYWORD, "finish", Line: 37, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 15
+Lines processed                : 38
+Comments removed               : 11
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 5
+  STRING       : 8
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Newline_str                    | unknown    | Line: 28   Col: 1    | Freq: 1
+  Tab_str                        | unknown    | Line: 29   Col: 1    | Freq: 1
+  Quote_str                      | unknown    | Line: 30   Col: 1    | Freq: 1
+  Backslash_str                  | unknown    | Line: 31   Col: 1    | Freq: 1
+  Mixed_str                      | unknown    | Line: 32   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test4.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 4: Lexical Errors", Line: 1, Col: 1>
+<COMMENT, "## Tests all error types the scanner must detect and recover from", Line: 2, Col: 1>
+<COMMENT, "## Error Type 1: Invalid characters", Line: 4, Col: 1>
+<ERROR, "@", Line: 5, Col: 1>
+<ERROR, "$", Line: 6, Col: 1>
+<COMMENT, "## Error Type 2: Malformed float - missing digits after dot", Line: 8, Col: 1>
+<ERROR, "3.", Line: 9, Col: 1>
+<COMMENT, "## Error Type 3: Malformed float - missing digits before dot", Line: 11, Col: 1>
+<ERROR, ".14", Line: 12, Col: 1>
+<COMMENT, "## Error Type 4: Malformed float - too many decimal digits", Line: 14, Col: 1>
+<FLOAT, "1.234567", Line: 15, Col: 1>
+<INTEGER, "8", Line: 15, Col: 9>
+<COMMENT, "## Error Type 5: Invalid identifier - starts with lowercase", Line: 17, Col: 1>
+<ERROR, "my", Line: 18, Col: 1>
+<IDENTIFIER, "Variable", Line: 18, Col: 3>
+<ERROR, "invalid", Line: 19, Col: 1>
+<IDENTIFIER, "Name", Line: 19, Col: 8>
+<COMMENT, "## Error Type 6: Invalid identifier - exceeds 31 characters", Line: 21, Col: 1>
+<ERROR, "Averylongidentifiernamethatexceedsthemaximumlengthallowed", Line: 22, Col: 1>
+<COMMENT, "## Error Type 7: Unterminated string literal", Line: 24, Col: 1>
+<ERROR, ""this string is never closed", Line: 25, Col: 1>
+<COMMENT, "## Error Type 8: Unclosed multi-line comment", Line: 27, Col: 1>
+<ERROR, "#* unclosed comment", Line: 29, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 13
+Lines processed                : 29
+Comments removed               : 10
+
+Token counts by type:
+  IDENTIFIER   : 2
+  INTEGER      : 1
+  FLOAT        : 1
+  ERROR        : 9
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Variable                       | unknown    | Line: 18   Col: 3    | Freq: 1
+  Name                           | unknown    | Line: 19   Col: 8    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  Total errors: 9
+
+[ERROR] Type: INVALID_CHARACTER         | Line: 5    Col: 1    | Lexeme: "@"                  | Reason: Character '@' is not part of the language alphabet
+[ERROR] Type: INVALID_CHARACTER         | Line: 6    Col: 1    | Lexeme: "$"                  | Reason: Character '$' is not part of the language alphabet
+[ERROR] Type: MALFORMED_LITERAL         | Line: 9    Col: 1    | Lexeme: "3."                 | Reason: Missing digits after decimal point — '3.' is invalid, use '3.0'
+[ERROR] Type: MALFORMED_LITERAL         | Line: 12   Col: 1    | Lexeme: ".14"                | Reason: Missing digits before decimal point — '.14' is invalid, use '0.14'
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 18   Col: 1    | Lexeme: "my"                 | Reason: Identifier must begin with an uppercase letter (A-Z)
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 19   Col: 1    | Lexeme: "invalid"            | Reason: Identifier must begin with an uppercase letter (A-Z)
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 22   Col: 1    | Lexeme: "Averylongidentifiernamethatexceedsthemaximumlengthallowed" | Reason: Exceeds maximum length of 31 characters (length=57)
+[ERROR] Type: UNTERMINATED_STRING       | Line: 25   Col: 1    | Lexeme: ""this string is never closed" | Reason: String literal not closed before end of line or file
+[ERROR] Type: UNCLOSED_COMMENT          | Line: 29   Col: 1    | Lexeme: "#* unclosed comment" | Reason: Multi-line comment opened but never closed
+============================================
+
+
+==========================================
+Scanning: tests/test5.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 5: Comments", Line: 1, Col: 1>
+<COMMENT, "## Tests that comments are correctly removed", Line: 2, Col: 1>
+<COMMENT, "## Single line comment 1", Line: 4, Col: 1>
+<COMMENT, "## Single line comment 2", Line: 5, Col: 1>
+<COMMENT, "## Single line comment 3", Line: 6, Col: 1>
+<COMMENT, "*#", Line: 11, Col: 1>
+<KEYWORD, "start", Line: 13, Col: 1>
+<IDENTIFIER, "Count", Line: 15, Col: 1>
+<INTEGER, "10", Line: 16, Col: 1>
+<COMMENT, "*#", Line: 18, Col: 30>
+<IDENTIFIER, "Value", Line: 20, Col: 1>
+<FLOAT, "3.14", Line: 21, Col: 1>
+<COMMENT, "## Comment between tokens", Line: 23, Col: 1>
+<COMMENT, "*#", Line: 28, Col: 1>
+<KEYWORD, "finish", Line: 30, Col: 1>
+<COMMENT, "## Comment after finish", Line: 32, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 6
+Lines processed                : 33
+Comments removed               : 10
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 2
+  INTEGER      : 1
+  FLOAT        : 1
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Count                          | unknown    | Line: 15   Col: 1    | Freq: 1
+  Value                          | unknown    | Line: 20   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test1.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 1: All Valid Tokens", Line: 1, Col: 1>
+<COMMENT, "## Tests all 7 token types without operators", Line: 2, Col: 1>
+<KEYWORD, "start", Line: 4, Col: 1>
+<COMMENT, "## Integer identifiers", Line: 6, Col: 1>
+<IDENTIFIER, "Count", Line: 7, Col: 1>
+<IDENTIFIER, "Zero", Line: 8, Col: 1>
+<IDENTIFIER, "Large", Line: 9, Col: 1>
+<COMMENT, "## Float identifiers", Line: 11, Col: 1>
+<IDENTIFIER, "Pi", Line: 12, Col: 1>
+<IDENTIFIER, "Small", Line: 13, Col: 1>
+<COMMENT, "## String identifiers", Line: 15, Col: 1>
+<IDENTIFIER, "Greeting", Line: 16, Col: 1>
+<IDENTIFIER, "Message", Line: 17, Col: 1>
+<COMMENT, "## Boolean identifiers", Line: 19, Col: 1>
+<IDENTIFIER, "Is_valid", Line: 20, Col: 1>
+<IDENTIFIER, "Is_done", Line: 21, Col: 1>
+<COMMENT, "## Integer values", Line: 23, Col: 1>
+<INTEGER, "42", Line: 24, Col: 1>
+<INTEGER, "0", Line: 25, Col: 1>
+<INTEGER, "9999", Line: 26, Col: 1>
+<COMMENT, "## Float values", Line: 28, Col: 1>
+<FLOAT, "3.14", Line: 29, Col: 1>
+<FLOAT, "0.000001", Line: 30, Col: 1>
+<FLOAT, "1.5e10", Line: 31, Col: 1>
+<FLOAT, "2.0E-3", Line: 32, Col: 1>
+<COMMENT, "## String values", Line: 34, Col: 1>
+<STRING, ""Hello World"", Line: 35, Col: 1>
+<STRING, ""line1\nline2"", Line: 36, Col: 1>
+<STRING, ""col1\tcol2"", Line: 37, Col: 1>
+<STRING, ""He said \"hi\""", Line: 38, Col: 1>
+<STRING, ""path\\file"", Line: 39, Col: 1>
+<COMMENT, "## Boolean values", Line: 41, Col: 1>
+<BOOLEAN, "true", Line: 42, Col: 1>
+<BOOLEAN, "false", Line: 43, Col: 1>
+<COMMENT, "## Single line comment - ignored", Line: 45, Col: 1>
+<COMMENT, "## Another comment here", Line: 46, Col: 1>
+<COMMENT, "*#", Line: 51, Col: 1>
+<KEYWORD, "finish", Line: 53, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 25
+Lines processed                : 53
+Comments removed               : 13
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 9
+  INTEGER      : 3
+  FLOAT        : 4
+  STRING       : 5
+  BOOLEAN      : 2
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Count                          | unknown    | Line: 7    Col: 1    | Freq: 1
+  Zero                           | unknown    | Line: 8    Col: 1    | Freq: 1
+  Large                          | unknown    | Line: 9    Col: 1    | Freq: 1
+  Pi                             | unknown    | Line: 12   Col: 1    | Freq: 1
+  Small                          | unknown    | Line: 13   Col: 1    | Freq: 1
+  Greeting                       | unknown    | Line: 16   Col: 1    | Freq: 1
+  Message                        | unknown    | Line: 17   Col: 1    | Freq: 1
+  Is_valid                       | unknown    | Line: 20   Col: 1    | Freq: 1
+  Is_done                        | unknown    | Line: 21   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test2.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 2: Complex Expressions", Line: 1, Col: 1>
+<COMMENT, "## Tests keywords and identifiers in complex combinations", Line: 2, Col: 1>
+<KEYWORD, "start", Line: 4, Col: 1>
+<COMMENT, "## All keywords tested", Line: 6, Col: 1>
+<KEYWORD, "condition", Line: 7, Col: 1>
+<KEYWORD, "loop", Line: 8, Col: 1>
+<KEYWORD, "declare", Line: 9, Col: 1>
+<KEYWORD, "output", Line: 10, Col: 1>
+<KEYWORD, "input", Line: 11, Col: 1>
+<KEYWORD, "function", Line: 12, Col: 1>
+<KEYWORD, "return", Line: 13, Col: 1>
+<KEYWORD, "break", Line: 14, Col: 1>
+<KEYWORD, "continue", Line: 15, Col: 1>
+<KEYWORD, "else", Line: 16, Col: 1>
+<COMMENT, "## Multiple identifiers", Line: 18, Col: 1>
+<IDENTIFIER, "X", Line: 19, Col: 1>
+<IDENTIFIER, "Y", Line: 20, Col: 1>
+<IDENTIFIER, "Result", Line: 21, Col: 1>
+<IDENTIFIER, "Counter", Line: 22, Col: 1>
+<IDENTIFIER, "Total_sum", Line: 23, Col: 1>
+<IDENTIFIER, "My_var2", Line: 24, Col: 1>
+<COMMENT, "## Integer combinations", Line: 26, Col: 1>
+<INTEGER, "10", Line: 27, Col: 1>
+<INTEGER, "20", Line: 28, Col: 1>
+<INTEGER, "100", Line: 29, Col: 1>
+<INTEGER, "0", Line: 30, Col: 1>
+<INTEGER, "9999", Line: 31, Col: 1>
+<COMMENT, "## Float combinations", Line: 33, Col: 1>
+<FLOAT, "3.5e2", Line: 34, Col: 1>
+<FLOAT, "1.5E10", Line: 35, Col: 1>
+<FLOAT, "2.0E-3", Line: 36, Col: 1>
+<FLOAT, "0.123456", Line: 37, Col: 1>
+<COMMENT, "## Boolean combinations", Line: 39, Col: 1>
+<BOOLEAN, "true", Line: 40, Col: 1>
+<BOOLEAN, "false", Line: 41, Col: 1>
+<COMMENT, "## String combinations", Line: 43, Col: 1>
+<STRING, ""complex expression test"", Line: 44, Col: 1>
+<STRING, ""another string"", Line: 45, Col: 1>
+<COMMENT, "## Nested keyword usage", Line: 47, Col: 1>
+<KEYWORD, "start", Line: 48, Col: 1>
+<KEYWORD, "condition", Line: 49, Col: 1>
+<KEYWORD, "loop", Line: 50, Col: 1>
+<KEYWORD, "finish", Line: 51, Col: 1>
+<KEYWORD, "finish", Line: 53, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 35
+Lines processed                : 54
+Comments removed               : 9
+
+Token counts by type:
+  KEYWORD      : 16
+  IDENTIFIER   : 6
+  INTEGER      : 5
+  FLOAT        : 4
+  STRING       : 2
+  BOOLEAN      : 2
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  X                              | unknown    | Line: 19   Col: 1    | Freq: 1
+  Y                              | unknown    | Line: 20   Col: 1    | Freq: 1
+  Result                         | unknown    | Line: 21   Col: 1    | Freq: 1
+  Counter                        | unknown    | Line: 22   Col: 1    | Freq: 1
+  Total_sum                      | unknown    | Line: 23   Col: 1    | Freq: 1
+  My_var2                        | unknown    | Line: 24   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test3.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 3: String Literals with Escape Sequences", Line: 1, Col: 1>
+<COMMENT, "## Tests all valid escape sequences in strings", Line: 2, Col: 1>
+<KEYWORD, "start", Line: 4, Col: 1>
+<COMMENT, "## Newline escape", Line: 6, Col: 1>
+<STRING, ""Hello\nWorld"", Line: 7, Col: 1>
+<COMMENT, "## Tab escape", Line: 9, Col: 1>
+<STRING, ""Column1\tColumn2"", Line: 10, Col: 1>
+<COMMENT, "## Quote escape", Line: 12, Col: 1>
+<STRING, ""He said \"hello\""", Line: 13, Col: 1>
+<COMMENT, "## Backslash escape", Line: 15, Col: 1>
+<STRING, ""C:\\Users\\file"", Line: 16, Col: 1>
+<COMMENT, "## Return escape", Line: 18, Col: 1>
+<STRING, ""line\r"", Line: 19, Col: 1>
+<COMMENT, "## Multiple escapes in one string", Line: 21, Col: 1>
+<STRING, ""tab\there\nnewline\"quote"", Line: 22, Col: 1>
+<COMMENT, "## Empty string", Line: 24, Col: 1>
+<STRING, """", Line: 25, Col: 1>
+<COMMENT, "## Strings with identifiers", Line: 27, Col: 1>
+<IDENTIFIER, "Newline_str", Line: 28, Col: 1>
+<IDENTIFIER, "Tab_str", Line: 29, Col: 1>
+<IDENTIFIER, "Quote_str", Line: 30, Col: 1>
+<IDENTIFIER, "Backslash_str", Line: 31, Col: 1>
+<IDENTIFIER, "Mixed_str", Line: 32, Col: 1>
+<COMMENT, "## Long string", Line: 34, Col: 1>
+<STRING, ""This is a longer string with many words in it"", Line: 35, Col: 1>
+<KEYWORD, "finish", Line: 37, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 15
+Lines processed                : 38
+Comments removed               : 11
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 5
+  STRING       : 8
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Newline_str                    | unknown    | Line: 28   Col: 1    | Freq: 1
+  Tab_str                        | unknown    | Line: 29   Col: 1    | Freq: 1
+  Quote_str                      | unknown    | Line: 30   Col: 1    | Freq: 1
+  Backslash_str                  | unknown    | Line: 31   Col: 1    | Freq: 1
+  Mixed_str                      | unknown    | Line: 32   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test4.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 4: Lexical Errors", Line: 1, Col: 1>
+<COMMENT, "## Tests all error types the scanner must detect and recover from", Line: 2, Col: 1>
+<COMMENT, "## Error Type 1: Invalid characters", Line: 4, Col: 1>
+<ERROR, "@", Line: 5, Col: 1>
+<ERROR, "$", Line: 6, Col: 1>
+<COMMENT, "## Error Type 2: Malformed float - missing digits after dot", Line: 8, Col: 1>
+<ERROR, "3.", Line: 9, Col: 1>
+<COMMENT, "## Error Type 3: Malformed float - missing digits before dot", Line: 11, Col: 1>
+<ERROR, ".14", Line: 12, Col: 1>
+<COMMENT, "## Error Type 4: Malformed float - too many decimal digits", Line: 14, Col: 1>
+<FLOAT, "1.234567", Line: 15, Col: 1>
+<INTEGER, "8", Line: 15, Col: 9>
+<COMMENT, "## Error Type 5: Invalid identifier - starts with lowercase", Line: 17, Col: 1>
+<ERROR, "my", Line: 18, Col: 1>
+<IDENTIFIER, "Variable", Line: 18, Col: 3>
+<ERROR, "invalid", Line: 19, Col: 1>
+<IDENTIFIER, "Name", Line: 19, Col: 8>
+<COMMENT, "## Error Type 6: Invalid identifier - exceeds 31 characters", Line: 21, Col: 1>
+<ERROR, "Averylongidentifiernamethatexceedsthemaximumlengthallowed", Line: 22, Col: 1>
+<COMMENT, "## Error Type 7: Unterminated string literal", Line: 24, Col: 1>
+<ERROR, ""this string is never closed", Line: 25, Col: 1>
+<COMMENT, "## Error Type 8: Unclosed multi-line comment", Line: 27, Col: 1>
+<ERROR, "#* unclosed comment", Line: 29, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 13
+Lines processed                : 29
+Comments removed               : 10
+
+Token counts by type:
+  IDENTIFIER   : 2
+  INTEGER      : 1
+  FLOAT        : 1
+  ERROR        : 9
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Variable                       | unknown    | Line: 18   Col: 3    | Freq: 1
+  Name                           | unknown    | Line: 19   Col: 8    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  Total errors: 9
+
+[ERROR] Type: INVALID_CHARACTER         | Line: 5    Col: 1    | Lexeme: "@"                  | Reason: Character '@' is not part of the language alphabet
+[ERROR] Type: INVALID_CHARACTER         | Line: 6    Col: 1    | Lexeme: "$"                  | Reason: Character '$' is not part of the language alphabet
+[ERROR] Type: MALFORMED_LITERAL         | Line: 9    Col: 1    | Lexeme: "3."                 | Reason: Missing digits after decimal point — '3.' is invalid, use '3.0'
+[ERROR] Type: MALFORMED_LITERAL         | Line: 12   Col: 1    | Lexeme: ".14"                | Reason: Missing digits before decimal point — '.14' is invalid, use '0.14'
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 18   Col: 1    | Lexeme: "my"                 | Reason: Identifier must begin with an uppercase letter (A-Z)
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 19   Col: 1    | Lexeme: "invalid"            | Reason: Identifier must begin with an uppercase letter (A-Z)
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 22   Col: 1    | Lexeme: "Averylongidentifiernamethatexceedsthemaximumlengthallowed" | Reason: Exceeds maximum length of 31 characters (length=57)
+[ERROR] Type: UNTERMINATED_STRING       | Line: 25   Col: 1    | Lexeme: ""this string is never closed" | Reason: String literal not closed before end of line or file
+[ERROR] Type: UNCLOSED_COMMENT          | Line: 29   Col: 1    | Lexeme: "#* unclosed comment" | Reason: Multi-line comment opened but never closed
+============================================
+
+
+==========================================
+Scanning: tests/test5.lang
+==========================================
+========== JFLEX TOKENS ==========
+<COMMENT, "## Test 5: Comments", Line: 1, Col: 1>
+<COMMENT, "## Tests that comments are correctly removed", Line: 2, Col: 1>
+<COMMENT, "## Single line comment 1", Line: 4, Col: 1>
+<COMMENT, "## Single line comment 2", Line: 5, Col: 1>
+<COMMENT, "## Single line comment 3", Line: 6, Col: 1>
+<COMMENT, "*#", Line: 11, Col: 1>
+<KEYWORD, "start", Line: 13, Col: 1>
+<IDENTIFIER, "Count", Line: 15, Col: 1>
+<INTEGER, "10", Line: 16, Col: 1>
+<COMMENT, "*#", Line: 18, Col: 30>
+<IDENTIFIER, "Value", Line: 20, Col: 1>
+<FLOAT, "3.14", Line: 21, Col: 1>
+<COMMENT, "## Comment between tokens", Line: 23, Col: 1>
+<COMMENT, "*#", Line: 28, Col: 1>
+<KEYWORD, "finish", Line: 30, Col: 1>
+<COMMENT, "## Comment after finish", Line: 32, Col: 1>
+
+========== JFLEX SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 6
+Lines processed                : 33
+Comments removed               : 10
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 2
+  INTEGER      : 1
+  FLOAT        : 1
+===============================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Count                          | unknown    | Line: 15   Col: 1    | Freq: 1
+  Value                          | unknown    | Line: 20   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test1.lang
+==========================================
+========== TOKENS ==========
+<KEYWORD, "start", Line: 4, Col: 1>
+<IDENTIFIER, "Count", Line: 7, Col: 1>
+<IDENTIFIER, "Zero", Line: 8, Col: 1>
+<IDENTIFIER, "Large", Line: 9, Col: 1>
+<IDENTIFIER, "Pi", Line: 12, Col: 1>
+<IDENTIFIER, "Small", Line: 13, Col: 1>
+<IDENTIFIER, "Greeting", Line: 16, Col: 1>
+<IDENTIFIER, "Message", Line: 17, Col: 1>
+<IDENTIFIER, "Is_valid", Line: 20, Col: 1>
+<IDENTIFIER, "Is_done", Line: 21, Col: 1>
+<INTEGER, "42", Line: 24, Col: 1>
+<INTEGER, "0", Line: 25, Col: 1>
+<INTEGER, "9999", Line: 26, Col: 1>
+<FLOAT, "3.14", Line: 29, Col: 1>
+<FLOAT, "0.000001", Line: 30, Col: 1>
+<FLOAT, "1.5e10", Line: 31, Col: 1>
+<FLOAT, "2.0E-3", Line: 32, Col: 1>
+<STRING, ""Hello World"", Line: 35, Col: 1>
+<STRING, ""line1\nline2"", Line: 36, Col: 1>
+<STRING, ""col1\tcol2"", Line: 37, Col: 1>
+<STRING, ""He said \"hi\""", Line: 38, Col: 1>
+<STRING, ""path\\file"", Line: 39, Col: 1>
+<BOOLEAN, "true", Line: 42, Col: 1>
+<BOOLEAN, "false", Line: 43, Col: 1>
+<KEYWORD, "finish", Line: 53, Col: 1>
+
+========== SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 25
+Lines processed               : 53
+Comments removed              : 13
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 9
+  INTEGER      : 3
+  FLOAT        : 4
+  STRING       : 5
+  BOOLEAN      : 2
+=========================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Count                          | unknown    | Line: 7    Col: 1    | Freq: 1
+  Zero                           | unknown    | Line: 8    Col: 1    | Freq: 1
+  Large                          | unknown    | Line: 9    Col: 1    | Freq: 1
+  Pi                             | unknown    | Line: 12   Col: 1    | Freq: 1
+  Small                          | unknown    | Line: 13   Col: 1    | Freq: 1
+  Greeting                       | unknown    | Line: 16   Col: 1    | Freq: 1
+  Message                        | unknown    | Line: 17   Col: 1    | Freq: 1
+  Is_valid                       | unknown    | Line: 20   Col: 1    | Freq: 1
+  Is_done                        | unknown    | Line: 21   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test2.lang
+==========================================
+========== TOKENS ==========
+<KEYWORD, "start", Line: 4, Col: 1>
+<KEYWORD, "condition", Line: 7, Col: 1>
+<KEYWORD, "loop", Line: 8, Col: 1>
+<KEYWORD, "declare", Line: 9, Col: 1>
+<KEYWORD, "output", Line: 10, Col: 1>
+<KEYWORD, "input", Line: 11, Col: 1>
+<KEYWORD, "function", Line: 12, Col: 1>
+<KEYWORD, "return", Line: 13, Col: 1>
+<KEYWORD, "break", Line: 14, Col: 1>
+<KEYWORD, "continue", Line: 15, Col: 1>
+<KEYWORD, "else", Line: 16, Col: 1>
+<IDENTIFIER, "X", Line: 19, Col: 1>
+<IDENTIFIER, "Y", Line: 20, Col: 1>
+<IDENTIFIER, "Result", Line: 21, Col: 1>
+<IDENTIFIER, "Counter", Line: 22, Col: 1>
+<IDENTIFIER, "Total_sum", Line: 23, Col: 1>
+<IDENTIFIER, "My_var2", Line: 24, Col: 1>
+<INTEGER, "10", Line: 27, Col: 1>
+<INTEGER, "20", Line: 28, Col: 1>
+<INTEGER, "100", Line: 29, Col: 1>
+<INTEGER, "0", Line: 30, Col: 1>
+<INTEGER, "9999", Line: 31, Col: 1>
+<FLOAT, "3.5e2", Line: 34, Col: 1>
+<FLOAT, "1.5E10", Line: 35, Col: 1>
+<FLOAT, "2.0E-3", Line: 36, Col: 1>
+<FLOAT, "0.123456", Line: 37, Col: 1>
+<BOOLEAN, "true", Line: 40, Col: 1>
+<BOOLEAN, "false", Line: 41, Col: 1>
+<STRING, ""complex expression test"", Line: 44, Col: 1>
+<STRING, ""another string"", Line: 45, Col: 1>
+<KEYWORD, "start", Line: 48, Col: 1>
+<KEYWORD, "condition", Line: 49, Col: 1>
+<KEYWORD, "loop", Line: 50, Col: 1>
+<KEYWORD, "finish", Line: 51, Col: 1>
+<KEYWORD, "finish", Line: 53, Col: 1>
+
+========== SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 35
+Lines processed               : 54
+Comments removed              : 9
+
+Token counts by type:
+  KEYWORD      : 16
+  IDENTIFIER   : 6
+  INTEGER      : 5
+  FLOAT        : 4
+  STRING       : 2
+  BOOLEAN      : 2
+=========================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  X                              | unknown    | Line: 19   Col: 1    | Freq: 1
+  Y                              | unknown    | Line: 20   Col: 1    | Freq: 1
+  Result                         | unknown    | Line: 21   Col: 1    | Freq: 1
+  Counter                        | unknown    | Line: 22   Col: 1    | Freq: 1
+  Total_sum                      | unknown    | Line: 23   Col: 1    | Freq: 1
+  My_var2                        | unknown    | Line: 24   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test3.lang
+==========================================
+========== TOKENS ==========
+<KEYWORD, "start", Line: 4, Col: 1>
+<STRING, ""Hello\nWorld"", Line: 7, Col: 1>
+<STRING, ""Column1\tColumn2"", Line: 10, Col: 1>
+<STRING, ""He said \"hello\""", Line: 13, Col: 1>
+<STRING, ""C:\\Users\\file"", Line: 16, Col: 1>
+<STRING, ""line\r"", Line: 19, Col: 1>
+<STRING, ""tab\there\nnewline\"quote"", Line: 22, Col: 1>
+<STRING, """", Line: 25, Col: 1>
+<IDENTIFIER, "Newline_str", Line: 28, Col: 1>
+<IDENTIFIER, "Tab_str", Line: 29, Col: 1>
+<IDENTIFIER, "Quote_str", Line: 30, Col: 1>
+<IDENTIFIER, "Backslash_str", Line: 31, Col: 1>
+<IDENTIFIER, "Mixed_str", Line: 32, Col: 1>
+<STRING, ""This is a longer string with many words in it"", Line: 35, Col: 1>
+<KEYWORD, "finish", Line: 37, Col: 1>
+
+========== SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 15
+Lines processed               : 38
+Comments removed              : 11
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 5
+  STRING       : 8
+=========================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Newline_str                    | unknown    | Line: 28   Col: 1    | Freq: 1
+  Tab_str                        | unknown    | Line: 29   Col: 1    | Freq: 1
+  Quote_str                      | unknown    | Line: 30   Col: 1    | Freq: 1
+  Backslash_str                  | unknown    | Line: 31   Col: 1    | Freq: 1
+  Mixed_str                      | unknown    | Line: 32   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+
+
+==========================================
+Scanning: tests/test4.lang
+==========================================
+========== TOKENS ==========
+<ERROR, "@", Line: 5, Col: 1>
+<ERROR, "$", Line: 6, Col: 1>
+<ERROR, "3.", Line: 9, Col: 1>
+<INTEGER, "14", Line: 12, Col: 2>
+<ERROR, "1.2345678", Line: 15, Col: 1>
+<ERROR, "my", Line: 18, Col: 1>
+<IDENTIFIER, "Variable", Line: 18, Col: 3>
+<ERROR, "invalid", Line: 19, Col: 1>
+<IDENTIFIER, "Name", Line: 19, Col: 8>
+<ERROR, "Averylongidentifiernamethatexceedsthemaximumlengthallowed", Line: 22, Col: 1>
+<ERROR, ""this string is never closed", Line: 25, Col: 1>
+<ERROR, "#* this comment is opened but never closed
+", Line: 28, Col: 1>
+
+========== SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 12
+Lines processed               : 29
+Comments removed              : 10
+
+Token counts by type:
+  IDENTIFIER   : 2
+  INTEGER      : 1
+  ERROR        : 9
+=========================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Variable                       | unknown    | Line: 18   Col: 3    | Freq: 1
+  Name                           | unknown    | Line: 19   Col: 8    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  Total errors: 9
+
+[ERROR] Type: INVALID_CHARACTER         | Line: 5    Col: 1    | Lexeme: "@"                  | Reason: Character '@' is not part of the language alphabet
+[ERROR] Type: INVALID_CHARACTER         | Line: 6    Col: 1    | Lexeme: "$"                  | Reason: Character '$' is not part of the language alphabet
+[ERROR] Type: MALFORMED_LITERAL         | Line: 9    Col: 1    | Lexeme: "3."                 | Reason: Missing digits after decimal point — '3.' is invalid, use '3.0'
+[ERROR] Type: MALFORMED_LITERAL         | Line: 15   Col: 1    | Lexeme: "1.2345678"          | Reason: Too many decimal digits — maximum 6 allowed after decimal point
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 18   Col: 1    | Lexeme: "my"                 | Reason: Identifier must begin with an uppercase letter (A-Z)
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 19   Col: 1    | Lexeme: "invalid"            | Reason: Identifier must begin with an uppercase letter (A-Z)
+[ERROR] Type: INVALID_IDENTIFIER        | Line: 22   Col: 1    | Lexeme: "Averylongidentifiernamethatexceedsthemaximumlengthallowed" | Reason: Exceeds maximum length of 31 characters (length=57)
+[ERROR] Type: UNTERMINATED_STRING       | Line: 25   Col: 1    | Lexeme: ""this string is never closed" | Reason: String literal not closed before end of line or file
+[ERROR] Type: UNCLOSED_COMMENT          | Line: 28   Col: 1    | Lexeme: "#* this comment is opened but never closed
+" | Reason: Multi-line comment opened but never closed
+============================================
+
+
+==========================================
+Scanning: tests/test5.lang
+==========================================
+========== TOKENS ==========
+<KEYWORD, "start", Line: 13, Col: 1>
+<IDENTIFIER, "Count", Line: 15, Col: 1>
+<INTEGER, "10", Line: 16, Col: 1>
+<IDENTIFIER, "Value", Line: 20, Col: 1>
+<FLOAT, "3.14", Line: 21, Col: 1>
+<KEYWORD, "finish", Line: 30, Col: 1>
+
+========== SCANNER STATISTICS ==========
+Total tokens (excl. comments) : 6
+Lines processed               : 33
+Comments removed              : 10
+
+Token counts by type:
+  KEYWORD      : 2
+  IDENTIFIER   : 2
+  INTEGER      : 1
+  FLOAT        : 1
+=========================================
+
+
+============== SYMBOL TABLE ==============
+  Name                           | Type       | First Occurrence | Frequency
+  ----------------------------------------------------------------------
+  Count                          | unknown    | Line: 15   Col: 1    | Freq: 1
+  Value                          | unknown    | Line: 20   Col: 1    | Freq: 1
+==========================================
+
+
+============== LEXICAL ERRORS ==============
+  No errors found.
+============================================
+

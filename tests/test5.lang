@@ -1,0 +1,32 @@
+## Test 5: Comments
+## Tests that comments are correctly removed
+
+## Single line comment 1
+## Single line comment 2
+## Single line comment 3
+
+#*
+   Multi-line comment block 1
+   spanning multiple lines
+*#
+
+start
+
+Count
+10
+
+#* inline multi-line comment *#
+
+Value
+3.14
+
+## Comment between tokens
+
+#*
+   Second multi-line
+   comment block
+*#
+
+finish
+
+## Comment after finish

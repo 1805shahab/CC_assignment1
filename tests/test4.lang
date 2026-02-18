@@ -1,0 +1,28 @@
+## Test 4: Lexical Errors
+## Tests all error types the scanner must detect and recover from
+
+## Error Type 1: Invalid characters
+@
+$
+
+## Error Type 2: Malformed float - missing digits after dot
+3.
+
+## Error Type 3: Malformed float - missing digits before dot
+.14
+
+## Error Type 4: Malformed float - too many decimal digits
+1.2345678
+
+## Error Type 5: Invalid identifier - starts with lowercase
+myVariable
+invalidName
+
+## Error Type 6: Invalid identifier - exceeds 31 characters
+Averylongidentifiernamethatexceedsthemaximumlengthallowed
+
+## Error Type 7: Unterminated string literal
+"this string is never closed
+
+## Error Type 8: Unclosed multi-line comment
+#* this comment is opened but never closed
